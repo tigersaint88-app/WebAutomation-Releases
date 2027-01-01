@@ -4,10 +4,13 @@
 import json
 import re
 import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
 
 
-def validate(path: str) -> None:
-    with open(path, encoding="utf-8") as handle:
+def validate(path: Path) -> None:
+    with path.open(encoding="utf-8") as handle:
         server = json.load(handle)
 
     name = server["name"]
@@ -27,4 +30,4 @@ def validate(path: str) -> None:
 
 
 if __name__ == "__main__":
-    validate(sys.argv[1] if len(sys.argv) > 1 else "registry/server.json.example")
+    validate(Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "registry" / "server.json.example")
