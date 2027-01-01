@@ -1,0 +1,12 @@
+# Downloadable binaries and release archives are attached to GitHub Releases.
+*.tgz
+*.zip
+SHA256SUMS.txt
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tigersaint88-app/webautomation",
+  "title": "MARS Web Automation",
+  "description": "Drive web apps over MCP: scan objects, fill forms, click, assert, capture and run test cases.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/tigersaint88-app/WebAutomation-Releases",
+  "repository": {
+    "url": "https://github.com/tigersaint88-app/WebAutomation-Releases",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "mars-web-automation-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "FORGE_API_URL",
+          "description": "Base URL of the web application under test. Defaults to http://localhost:4173.",
+          "isRequired": false,
+          "format": "string"
+        },
+        {
+          "name": "FORGE_DATA_ROOT",
+          "description": "Where objects, fragments, test cases and run reports are stored.",
+          "isRequired": false,
+          "format": "string"
+        },
+        {
+          "name": "MARS_BROWSER_EXE",
+          "description": "Explicit path to Microsoft Edge or Google Chrome.",
+          "isRequired": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
